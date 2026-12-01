@@ -1,3 +1,3 @@
 
-<p align="center"><img src="https://imgs.xkcd.com/comics/trick_play.png"></p>
-<h2 align="center">Trick Play</h2>
+<p align="center"><img src="https://imgs.xkcd.com/comics/abandonment_function.png"></p>
+<h2 align="center">Abandonment Function</h2>
