@@ -1,3 +1,3 @@
 
-<p align="center"><img src="https://imgs.xkcd.com/comics/cohort_and_age_effects.png"></p>
-<h2 align="center">Cohort and Age Effects</h2>
+<p align="center"><img src="https://imgs.xkcd.com/comics/exoplanet_names_2.png"></p>
+<h2 align="center">Exoplanet Names 2</h2>
