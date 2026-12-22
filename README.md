@@ -1,3 +1,3 @@
 
-<p align="center"><img src="https://imgs.xkcd.com/comics/meta_alternating_current.png"></p>
-<h2 align="center">Meta-Alternating Current</h2>
+<p align="center"><img src="https://imgs.xkcd.com/comics/art_project.png"></p>
+<h2 align="center">Art Project</h2>
